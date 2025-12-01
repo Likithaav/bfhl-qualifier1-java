@@ -1,0 +1,6 @@
+com\example\bfhl\dto\FinalQueryRequest.class
+com\example\bfhl\exception\WebhookException.class
+com\example\bfhl\BfhlApplication.class
+com\example\bfhl\dto\GenerateWebhookRequest.class
+com\example\bfhl\dto\GenerateWebhookResponse.class
+com\example\bfhl\StartupRunner.class
